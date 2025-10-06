@@ -1,0 +1,144 @@
+
+{
+  "security.workspace.trust.untrustedFiles": "open",
+
+  "workbench.iconTheme": "vscode-icons",
+  "workbench.startupEditor": "none",
+  "workbench.colorTheme": "Owlet (Charcoal)",
+
+
+  "explorer.confirmDelete": false,
+  "explorer.confirmDragAndDrop": false,
+  "explorer.confirmPasteNative": false,
+  "explorer.compactFolders": false,
+
+  "editor.fontLigatures": true,
+  "editor.defaultFormatter": "esbenp.prettier-vscode",
+  "editor.fontFamily": "ComicShannsMono Nerd Font Mono",
+  "editor.fontSize": 14.5,
+  "editor.formatOnSave": true,
+  "editor.stickyScroll.enabled": false,
+  "editor.accessibilitySupport": "off",
+  "editor.tabSize": 4,
+  "editor.linkedEditing": true,
+  "editor.insertSpaces": false,
+  "editor.detectIndentation": false,
+  "editor.inlayHints.enabled": "offUnlessPressed",
+  "editor.tokenColorCustomizations": {
+  "editor.minimap.enabled": false,
+    "textMateRules": [
+      {
+        "scope": "comment",
+        "settings": {
+          "fontStyle": "italic"
+        }
+      }
+    ]
+  },
+
+  "terminal.integrated.fontSize": 14,
+
+  "search.exclude": {
+    "**/node_modules": true,
+    "**/dist": true,
+    "**/build": true
+  },
+
+  "files.associations": {
+    "*.yml": "yaml"
+  },
+  "files.watcherExclude": {
+    "**/node_modules": true,
+    "**/dist": true,
+    "**/build": true
+  },
+
+  "extensions.ignoreRecommendations": true,
+  "extensions.experimental.affinity": {
+    "vscodevim.vim": 1
+  },
+
+  "git.autofetch": true,
+  "git.confirmSync": false,
+  "git.openRepositoryInParentFolders": "always",
+  "git.ignoreRebaseWarning": true,
+
+  "vim.leader": "<space>",
+  "vim.useSystemClipboard": true,
+  "vim.smartRelativeLine": true,
+  "vim.highlightedyank.enable": true,
+  "vim.highlightedyank.color": "#99CCFF80",
+  "vim.highlightedyank.duration": 250,
+  "vim.foldfix": true,
+  "vim.handleKeys": {
+    "<C-p>": false,
+    "<C-k>": true,
+    "<C-j>": true
+  },
+  "vim.normalModeKeyBindingsNonRecursive": [
+    {
+      "before": ["<leader>"],
+      "commands": ["whichkey.show"]
+    }
+  ],
+  "vim.visualModeKeyBindingsNonRecursive": [
+    {
+      "before": ["<leader>"],
+      "commands": ["whichkey.show"]
+    }
+  ],
+
+  "vsicons.dontShowNewVersionMessage": true,
+
+  "github.copilot.enable": {
+    "*": true,
+    "plaintext": false,
+    "markdown": false,
+    "scminput": false
+  },
+  "github.copilot.nextEditSuggestions.enabled": true,
+
+  "gitlens.views.scm.grouped.views": {
+    "commits": true,
+    "branches": true,
+    "remotes": true,
+    "stashes": true,
+    "tags": true,
+    "worktrees": true,
+    "contributors": true,
+    "fileHistory": false,
+    "repositories": true,
+    "searchAndCompare": false,
+    "launchpad": true
+  },
+
+  "debug.javascript.codelens.npmScripts": "never",
+  "typescript.tsdk": "node_modules/typescript/lib",
+  "typescript.preferences.jsxAttributeCompletionStyle": "none",
+  "typescript.preferences.renameMatchingJsxTags": true,
+  "typescript.updateImportsOnFileMove.enabled": "always",
+  "javascript.preferences.renameMatchingJsxTags": true,
+  "javascript.preferences.jsxAttributeCompletionStyle": "none",
+  "javascript.updateImportsOnFileMove.enabled": "always",
+
+  "rust-analyzer.server.extraEnv": null,
+  "rust-analyzer.lens.run.enable": false,
+  "rust-analyzer.checkOnSave.command": "clippy",
+  "rust-analyzer.lens.enable": false,
+
+  "[prisma]": {
+    "editor.defaultFormatter": "Prisma.prisma"
+  },
+
+  "[rust]": {
+    "editor.defaultFormatter": "rust-lang.rust-analyzer",
+    "editor.semanticHighlighting.enabled": true
+  },
+
+  "[yaml]": {
+    "editor.tabSize": 4,
+    "editor.insertSpaces": true,
+    "editor.detectIndentation": false,
+    "editor.defaultFormatter": "redhat.vscode-yaml"
+  },
+}

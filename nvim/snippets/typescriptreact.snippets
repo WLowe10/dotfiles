@@ -1,0 +1,32 @@
+snippet react:component React Component
+	export interface ${1:Component}Props {};
+
+	export const ${1:Component} = ({}: ${1:Component}Props) => {
+		return (
+			<></>
+		)
+	};
+
+snippet react:div-component React Div Component
+	export interface ${1:Component}Props extends React.ComponentProps<"div"> {};
+
+	export const ${1:Component} = ({ className, ...props }: ${1:Component}Props) => {
+		return (
+			<div className={clsx("${2:my-class}", className)} />
+		)
+	};
+
+snippet remix:page Remix Page
+	export default function ${1:Page}() {
+		return (
+			<div>
+				<p>page</p>
+			</div>
+		);
+	}
+
+snippet remix:loader Remix Loader
+	export function loader ({}: LoaderFunctionArgs) => {
+		return {};
+	};
+
